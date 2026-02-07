@@ -1,0 +1,10 @@
+[
+  {
+    "label": "Build",
+    "command": "mkdir -Force \"$ZED_WORKTREE_ROOT\\build\"; gcc -Wall -g \"$ZED_FILE\" -o \"$ZED_WORKTREE_ROOT\\build\\$ZED_STEM.exe\" -I include -L lib -lraylib -lopengl32 -lgdi32 -lwinmm; if ($?) { & \"$ZED_WORKTREE_ROOT\\build\\$ZED_STEM.exe\" }",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "show_summary": false,
+    "show_command": false,
+  },
+]

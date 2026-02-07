@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "C:/path/to/your/project",
+    "command": "gcc -I include -L lib -lraylib -lopengl32 -lgdi32 -lwinmm -c main.c",
+    "file": "C:/path/to/your/project/main.c"
+  }
+]
